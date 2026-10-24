@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Third Coast Cinema — Houston film journalism from the inside.">
+  <title>Third Coast Cinema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="masthead">
+    <button class="menu" aria-label="Open menu">Menu</button>
+    <a class="wordmark" href="#top" aria-label="Third Coast Cinema home">
+      <span>THIRD COAST</span><strong>CINEMA</strong>
+    </a>
+    <a class="subscribe" href="#dispatch">Join the list</a>
+  </header>
+
+  <nav class="sections" aria-label="Sections">
+    <a href="#production">In Production</a>
+    <a href="#profiles">Profiles</a>
+    <a href="#houston">The Case for Houston</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">A new independent publication</p>
+        <h1>Houston makes movies.<br><em>We tell the story.</em></h1>
+        <p class="dek">Films do not appear by magic. They are built by crews, shaped by neighborhoods, and carried by a city that rarely gets the credit. Third Coast Cinema goes inside the work.</p>
+        <a class="read-link" href="#manifesto">Read our opening statement <span>→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract cinematic frame inspired by Houston at night">
+        <div class="sun"></div><div class="horizon"></div><span>29.7604° N<br>95.3698° W</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Editorial focus">
+      <span>ON SET</span><i>◆</i><span>BEHIND THE CREDITS</span><i>◆</i><span>HOUSTON, IN FRAME</span><i>◆</i><span>THE PEOPLE WHO MAKE THE PICTURE</span>
+    </section>
+
+    <section class="lead-story" id="manifesto">
+      <div class="story-number">001</div>
+      <div class="story-copy">
+        <p class="label">Opening Statement</p>
+        <h2>Third Coast Cinema Is Launching.<br>Here’s Why Houston Needs It.</h2>
+        <p>Houston has the films, the crews, and the stories. It is time the city had a film press that treats them like an industry.</p>
+        <a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Continue reading →</a>
+      </div>
+      <aside class="pullquote">“The story does not begin at the premiere. It begins when someone calls action.”</aside>
+    </section>
+
+    <section class="desk" id="production">
+      <header><p class="label">The Editorial Desk</p><h2>Three ways into the picture.</h2></header>
+      <div class="cards">
+        <article class="card rust"><span>01</span><p class="label">In Production</p><h3>Where the work is happening now.</h3><p>Shoot coverage, set visits, production diaries, and dispatches from the people making films across the Gulf Coast.</p><a href="#">Enter section →</a></article>
+        <article class="card cream" id="profiles"><span>02</span><p class="label">Profiles</p><h3>The names behind the names.</h3><p>Directors, grips, critics, editors, actors, and craftspeople in conversations that go deeper than the press kit.</p><a href="#">Enter section →</a></article>
+        <article class="card blue" id="houston"><span>03</span><p class="label">The Case for Houston</p><h3>A film city hiding in plain sight.</h3><p>Essays and arguments about what Houston has, what it needs, and why the industry should pay attention.</p><a href="#">Enter section →</a></article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="vertical">ABOUT TCC</p>
+      <div><p class="label">No red carpet required</p><h2>Film journalism<br>from the inside.</h2></div>
+      <div class="about-copy"><p>Third Coast Cinema covers the productions, crews, and people the rest of the press ignores. Founded in Houston by filmmaker Raffi Suarez, it is built for readers who care how the picture gets made—and who makes it possible.</p><p>Independent. Curious. Close to the work.</p></div>
+    </section>
+
+    <section class="dispatch" id="dispatch">
+      <p class="label">The Third Coast Dispatch</p>
+      <h2>Get the next story<br>before the credits roll.</h2>
+      <form><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="you@email.com"><button type="submit">Join the list →</button></form>
+      <small>Occasional emails. No junk. Unsubscribe anytime.</small>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#top"><span>THIRD COAST</span><strong>CINEMA</strong></a><p>Houston film journalism from the inside.</p><p>© 2026 Third Coast Cinema</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
