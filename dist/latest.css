@@ -48,6 +48,17 @@
   z-index: 3;
 }
 
+.feature-art small {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  color: var(--paper);
+  font-size: 9px;
+  letter-spacing: .04em;
+  z-index: 3;
+  text-shadow: 0 1px 8px rgba(0,0,0,.85);
+}
+
 .crew-photo,
 .houston-photo,
 .tile-photo {
@@ -56,8 +67,9 @@
   background-size: cover;
 }
 
-.crew-photo { background-image: linear-gradient(180deg, transparent 55%, rgba(15,18,20,.72)), url("images/houston-film-crew.png"); }
+.crew-photo { background-image: linear-gradient(180deg, transparent 55%, rgba(15,18,20,.72)), url("images/inertia-bts.jpg"); background-position: center 42%; }
 .houston-photo { background-image: linear-gradient(180deg, transparent 55%, rgba(15,18,20,.72)), url("images/houston-blue-hour.png"); }
+.festival-panel-photo { background-image: linear-gradient(180deg, transparent 50%, rgba(15,18,20,.8)), url("images/hcaf-panel-israel-angel.jpg"); background-position: center; background-repeat: no-repeat; background-size: cover; }
 
 .feature-copy { padding: 34px 34px 42px; }
 .story-meta {
@@ -113,6 +125,10 @@
 .city-photo { background-image: url("images/houston-blue-hour.png"); }
 .festival-photo { background-image: url("images/festival-night.png"); }
 .crew-detail { background-image: url("images/houston-film-crew.png"); background-position: 62% center; }
+.midnight-photo { background-image: url("images/midnight-high-erika-ubias.webp"); background-position: center 38%; }
+.programmer-photo { background-image: url("images/michael-robinson-tasha-gorel.jpg"); background-position: center 28%; }
+.inertia-photo { background-image: url("images/inertia-bts.jpg"); background-position: center 38%; }
+.photo-credit { font-size: 9px !important; line-height: 1.25 !important; opacity: .72; margin: -18px 0 18px !important; }
 
 .story-tile:last-child { border: 0; }
 .story-tile h3 { font-size: 31px; }
