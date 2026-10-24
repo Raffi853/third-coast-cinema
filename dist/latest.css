@@ -48,32 +48,16 @@
   z-index: 3;
 }
 
-.jazz-art {
-  background: radial-gradient(circle at 71% 38%, var(--acid) 0 12%, transparent 12.4%), linear-gradient(118deg, transparent 0 44%, rgba(238,233,221,.18) 44.5% 46%, transparent 46.5%), linear-gradient(145deg, #10151a 0 58%, #b83d25 58% 72%, #e69d43 72%);
+.crew-photo,
+.houston-photo,
+.tile-photo {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-.jazz-art::before {
-  content: "";
-  position: absolute;
-  width: 45%;
-  height: 130%;
-  left: 14%;
-  top: -10%;
-  border: 2px solid rgba(238,233,221,.65);
-  transform: rotate(24deg);
-}
-
-.plan-art { background: linear-gradient(180deg, #c94c2b 0 42%, #e9c665 42% 55%, #1d3c4e 55%); }
-.plan-art::before {
-  content: "";
-  position: absolute;
-  left: 8%;
-  right: 8%;
-  bottom: 20%;
-  height: 42%;
-  background: repeating-linear-gradient(90deg, var(--ink) 0 9%, transparent 9% 14%);
-  clip-path: polygon(0 70%,12% 52%,22% 66%,32% 21%,43% 54%,56% 4%,64% 49%,76% 31%,88% 61%,100% 42%,100% 100%,0 100%);
-}
+.crew-photo { background-image: linear-gradient(180deg, transparent 55%, rgba(15,18,20,.72)), url("images/houston-film-crew.png"); }
+.houston-photo { background-image: linear-gradient(180deg, transparent 55%, rgba(15,18,20,.72)), url("images/houston-blue-hour.png"); }
 
 .feature-copy { padding: 34px 34px 42px; }
 .story-meta {
@@ -111,12 +95,24 @@
 }
 
 .story-tile {
-  min-height: 390px;
+  min-height: 520px;
   padding: 28px;
   display: flex;
   flex-direction: column;
   border-right: 1px solid var(--ink);
 }
+
+.tile-photo {
+  height: 180px;
+  margin: -28px -28px 26px;
+  border-bottom: 1px solid var(--ink);
+  flex: 0 0 auto;
+}
+
+.edit-photo { background-image: url("images/edit-suite.png"); }
+.city-photo { background-image: url("images/houston-blue-hour.png"); }
+.festival-photo { background-image: url("images/festival-night.png"); }
+.crew-detail { background-image: url("images/houston-film-crew.png"); background-position: 62% center; }
 
 .story-tile:last-child { border: 0; }
 .story-tile h3 { font-size: 31px; }
@@ -132,5 +128,5 @@
   .latest-head { gap: 20px; }
   .feature:first-child, .story-tile { border-right: 0; border-bottom: 1px solid var(--ink); }
   .feature-art { height: 270px; }
-  .story-tile { min-height: 330px; }
+  .story-tile { min-height: 450px; }
 }
