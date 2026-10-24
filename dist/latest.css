@@ -1,0 +1,136 @@
+.latest {
+  padding: 7vw 4vw;
+  border-bottom: 1px solid var(--ink);
+}
+
+.latest-head {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 7vw;
+  align-items: end;
+  margin-bottom: 4vw;
+}
+
+.latest-head h2 {
+  font: 400 clamp(48px, 6vw, 88px)/.94 "Libre Caslon Display", serif;
+  margin: .45em 0 0;
+}
+
+.latest-intro {
+  font: 20px/1.5 "Libre Caslon Display", serif;
+  margin: 0 0 8px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--ink);
+}
+
+.feature { min-width: 0; }
+.feature:first-child { border-right: 1px solid var(--ink); }
+
+.feature-art {
+  height: 360px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--ink);
+}
+
+.feature-art span {
+  position: absolute;
+  left: 24px;
+  bottom: 20px;
+  color: var(--paper);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  z-index: 3;
+}
+
+.jazz-art {
+  background: radial-gradient(circle at 71% 38%, var(--acid) 0 12%, transparent 12.4%), linear-gradient(118deg, transparent 0 44%, rgba(238,233,221,.18) 44.5% 46%, transparent 46.5%), linear-gradient(145deg, #10151a 0 58%, #b83d25 58% 72%, #e69d43 72%);
+}
+
+.jazz-art::before {
+  content: "";
+  position: absolute;
+  width: 45%;
+  height: 130%;
+  left: 14%;
+  top: -10%;
+  border: 2px solid rgba(238,233,221,.65);
+  transform: rotate(24deg);
+}
+
+.plan-art { background: linear-gradient(180deg, #c94c2b 0 42%, #e9c665 42% 55%, #1d3c4e 55%); }
+.plan-art::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 20%;
+  height: 42%;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 9%, transparent 9% 14%);
+  clip-path: polygon(0 70%,12% 52%,22% 66%,32% 21%,43% 54%,56% 4%,64% 49%,76% 31%,88% 61%,100% 42%,100% 100%,0 100%);
+}
+
+.feature-copy { padding: 34px 34px 42px; }
+.story-meta {
+  display: flex;
+  justify-content: space-between;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: 10px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.feature h3, .story-tile h3 {
+  font: 400 42px/1.02 "Libre Caslon Display", serif;
+  margin: 22px 0 18px;
+}
+
+.feature-copy > p:not(.story-meta), .story-tile > p:not(.story-meta) { line-height: 1.6; }
+.feature a, .story-tile a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 600;
+  border-bottom: 1px solid;
+  padding-bottom: 5px;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--ink);
+  border-top: 0;
+}
+
+.story-tile {
+  min-height: 390px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--ink);
+}
+
+.story-tile:last-child { border: 0; }
+.story-tile h3 { font-size: 31px; }
+.story-tile a { align-self: start; margin-top: auto; }
+.rust-tile { background: #b9492b; }
+.paper-tile { background: #f3eee3; }
+.blue-tile { background: var(--blue); color: var(--paper); }
+.acid-tile { background: var(--acid); }
+.source-note { text-align: right; font-size: 10px; letter-spacing: .05em; opacity: .7; margin: 18px 0 0; }
+
+@media (max-width: 800px) {
+  .latest-head, .feature-grid, .story-grid { grid-template-columns: 1fr; }
+  .latest-head { gap: 20px; }
+  .feature:first-child, .story-tile { border-right: 0; border-bottom: 1px solid var(--ink); }
+  .feature-art { height: 270px; }
+  .story-tile { min-height: 330px; }
+}
