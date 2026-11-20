@@ -13,18 +13,9 @@
 
 .product-card{background:#171713;display:flex;flex-direction:column;min-height:360px}
 
-.product-swatch{position:relative;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:flex-end;padding:16px;overflow:hidden}
-.product-swatch span{font:400 56px/1 "Libre Caslon Display",serif;color:rgba(238,233,221,.08);line-height:1;position:absolute;bottom:12px;right:16px;z-index:0}
-
-/* Swatch color identities — each product gets a distinct palette */
-.swatch-tee  {background:linear-gradient(145deg,#1a1a16 0%,#0e0e0b 100%);border-bottom:3px solid #d6e569}
-.swatch-hoodie{background:linear-gradient(145deg,#111111 0%,#1c1c18 100%);border-bottom:3px solid #c94c2b}
-.swatch-poster{background:linear-gradient(145deg,#1d2a1a 0%,#0f1a0d 100%);border-bottom:3px solid #d6e569}
-.swatch-tote  {background:linear-gradient(145deg,#2a2015 0%,#1a1308 100%);border-bottom:3px solid #eee9dd}
-.swatch-mug   {background:linear-gradient(145deg,#1a1016 0%,#0e080c 100%);border-bottom:3px solid #c94c2b}
-.swatch-cap   {background:linear-gradient(145deg,#111820 0%,#0a1018 100%);border-bottom:3px solid #1d3c4e}
-.swatch-sweat {background:linear-gradient(145deg,#131313 0%,#0a0a0a 100%);border-bottom:3px solid #d6e569}
-.swatch-sticker{background:linear-gradient(145deg,#201510 0%,#140d08 100%);border-bottom:3px solid #c94c2b}
+.product-swatch{position:relative;aspect-ratio:1;overflow:hidden;background:#0e0e0b}
+.product-swatch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .4s ease}
+.product-card:hover .product-swatch img{transform:scale(1.04)}
 
 .product-info{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1}
 .product-sku{font:600 10px "DM Sans";text-transform:uppercase;letter-spacing:.18em;color:rgba(238,233,221,.35);margin:0 0 8px}
