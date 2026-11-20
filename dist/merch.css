@@ -32,5 +32,9 @@
 .store-open-btn{display:inline-block;background:#d6e569;color:#171713;text-decoration:none;font:600 12px "DM Sans";text-transform:uppercase;letter-spacing:.14em;padding:14px 28px 11px;border:0}
 .store-open-btn:hover{background:#c8d952}
 
+/* Coming-soon states — remove once Printify catalog is live */
+.coming-soon-link{color:rgba(238,233,221,.3)!important;border-color:rgba(238,233,221,.15)!important;cursor:default;pointer-events:none}
+.store-coming-soon{background:rgba(238,233,221,.12)!important;color:rgba(238,233,221,.35)!important;cursor:default;pointer-events:none}
+
 @media(max-width:1100px){.product-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.store-header{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}}
