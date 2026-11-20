@@ -1,1 +1,45 @@
-.store-tease{background:#171713;color:#eee9dd;border-bottom:1px solid #171713;padding:7vw 4vw;display:grid;grid-template-columns:30% 70%;gap:4vw}.store-copy{padding:2vw 0}.store-copy h2{font-family:"Libre Caslon Display",serif;font-weight:400;font-size:clamp(54px,7vw,104px);line-height:.85;margin:.5em 0;color:#d6e569}.store-copy h2 em{color:#c94c2b;font-style:normal}.store-copy>p:not(.label){font:22px/1.4 "Libre Caslon Display",serif;max-width:300px}.store-link,.merch-card a{color:inherit;text-decoration:none;font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600;border-bottom:1px solid;padding-bottom:6px}.store-open-btn{display:inline-block;background:#d6e569;color:#171713;text-decoration:none;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;border:1px solid #d6e569;border-bottom-width:3px;border-bottom-color:#171713;padding:14px 24px 10px;margin-top:8px}.store-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#eee9dd}.merch-card{background:#171713;color:#eee9dd;padding:22px}.merch-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:24px}.merch-card h3{font:42px/1 "Libre Caslon Display",serif;margin:8px 0}.merch-card p:not(.story-meta){line-height:1.5;color:#d6e569}.merch-card a{display:inline-block;margin-top:14px}.merch-grind img{background:#eee9dd}.merch-third img{background:#171713}@media(max-width:800px){.store-tease{grid-template-columns:1fr}.store-grid{grid-template-columns:1fr}}
+/* ─── Gift Shop ─────────────────────────────────────────────── */
+.store{background:#171713;color:#eee9dd;border-bottom:1px solid rgba(238,233,221,.15)}
+
+.store-header{display:grid;grid-template-columns:28% 72%;gap:4vw;padding:5vw 4vw 4vw;border-bottom:1px solid rgba(238,233,221,.1);align-items:end}
+.store-meta{display:flex;flex-direction:column;gap:28px}
+.store-browse-link{color:#d6e569;text-decoration:none;font:600 11px "DM Sans";text-transform:uppercase;letter-spacing:.15em;border-bottom:1px solid #d6e569;padding-bottom:4px;align-self:start}
+.store-title h2{font:400 clamp(52px,6.5vw,100px)/1 "Libre Caslon Display",serif;color:#d6e569;margin:.3em 0 .6em}
+.store-title h2 em{color:#c94c2b;font-style:normal}
+.store-title>p{font:20px/1.45 "Libre Caslon Display",serif;color:rgba(238,233,221,.6);max-width:380px;margin:0}
+
+/* Product grid */
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(238,233,221,.08)}
+
+.product-card{background:#171713;display:flex;flex-direction:column;min-height:360px}
+
+.product-swatch{position:relative;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:flex-end;padding:16px;overflow:hidden}
+.product-swatch span{font:400 56px/1 "Libre Caslon Display",serif;color:rgba(238,233,221,.08);line-height:1;position:absolute;bottom:12px;right:16px;z-index:0}
+
+/* Swatch color identities — each product gets a distinct palette */
+.swatch-tee  {background:linear-gradient(145deg,#1a1a16 0%,#0e0e0b 100%);border-bottom:3px solid #d6e569}
+.swatch-hoodie{background:linear-gradient(145deg,#111111 0%,#1c1c18 100%);border-bottom:3px solid #c94c2b}
+.swatch-poster{background:linear-gradient(145deg,#1d2a1a 0%,#0f1a0d 100%);border-bottom:3px solid #d6e569}
+.swatch-tote  {background:linear-gradient(145deg,#2a2015 0%,#1a1308 100%);border-bottom:3px solid #eee9dd}
+.swatch-mug   {background:linear-gradient(145deg,#1a1016 0%,#0e080c 100%);border-bottom:3px solid #c94c2b}
+.swatch-cap   {background:linear-gradient(145deg,#111820 0%,#0a1018 100%);border-bottom:3px solid #1d3c4e}
+.swatch-sweat {background:linear-gradient(145deg,#131313 0%,#0a0a0a 100%);border-bottom:3px solid #d6e569}
+.swatch-sticker{background:linear-gradient(145deg,#201510 0%,#140d08 100%);border-bottom:3px solid #c94c2b}
+
+.product-info{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1}
+.product-sku{font:600 10px "DM Sans";text-transform:uppercase;letter-spacing:.18em;color:rgba(238,233,221,.35);margin:0 0 8px}
+.product-card h3{font:400 22px/1.05 "Libre Caslon Display",serif;margin:0 0 8px;color:#eee9dd}
+.product-card>div>p:not(.product-sku){font:13px/1.55 "DM Sans";color:rgba(238,233,221,.55);flex:1;margin:0}
+
+.product-footer{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid rgba(238,233,221,.08)}
+.price{font:600 18px "DM Sans";color:#d6e569}
+.product-footer a{color:#eee9dd;text-decoration:none;font:600 10px "DM Sans";text-transform:uppercase;letter-spacing:.14em;border-bottom:1px solid rgba(238,233,221,.25);padding-bottom:3px;transition:color .15s,border-color .15s}
+.product-footer a:hover{color:#d6e569;border-color:#d6e569}
+
+/* CTA row */
+.store-cta{padding:28px 4vw;text-align:center;border-top:1px solid rgba(238,233,221,.08)}
+.store-open-btn{display:inline-block;background:#d6e569;color:#171713;text-decoration:none;font:600 12px "DM Sans";text-transform:uppercase;letter-spacing:.14em;padding:14px 28px 11px;border:0}
+.store-open-btn:hover{background:#c8d952}
+
+@media(max-width:1100px){.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.store-header{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}}
