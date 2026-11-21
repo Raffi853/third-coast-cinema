@@ -1,4 +1,6 @@
 {
-  "project_id": "appgprj_6adce32b0b588191bf83e7e49e6ea738",
-  "static": { "directory": "dist" }
+  "project_id": "appgprj_6b010a276f748191ac50886e10fa433e",
+  "static": {
+    "directory": "dist"
+  }
 }

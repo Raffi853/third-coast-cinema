@@ -1,243 +1,46 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Third Coast Cinema — Houston film journalism from the inside.">
-  <title>Third Coast Cinema</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="merch.css">
-  <link rel="stylesheet" href="latest.css">
-  <!-- Printify Pop-Up Store — Shop ID: 29829150 — re-enable once TCC products are live -->
-  <!-- <script async data-uid="29829150" src="https://cdn.printify.com/ecommerce.js"></script> -->
-</head>
-<body>
-  <div class="grain"></div>
-  <header class="masthead">
-    <button class="menu" aria-label="Open menu">Menu</button>
-    <a class="wordmark" href="#top" aria-label="Third Coast Cinema home">
-      <span>THIRD COAST</span><strong>CINEMA</strong>
-    </a>
-    <a class="subscribe" href="#dispatch">Join the list</a>
-  </header>
-
-  <nav class="sections" aria-label="Sections">
-    <a href="#production">In Production</a>
-    <a href="#profiles">Profiles</a>
-    <a href="#houston">The Case for Houston</a>
-    <a href="#about">About</a>
-    <a href="#store">Shop</a>
-  </nav>
-
-  <main id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Third Coast Cinema — movies, stories, and gear for the people who keep watching." />
+    <title>Third Coast Cinema</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Oswald:wght@400;500;600;700&display=swap');
+      :root { --ink:#11110f; --cream:#f3eee3; --red:#e84b3c; --yellow:#f4bc3c; }
+      * { box-sizing:border-box; }
+      body { margin:0; color:var(--cream); background:var(--ink); font-family:"DM Mono",monospace; }
+      .hero { min-height:100vh; padding:1.4rem clamp(1.25rem,5vw,5rem) 3rem; display:flex; flex-direction:column; overflow:hidden; position:relative; }
+      .hero::before { content:""; position:absolute; inset:0; opacity:.08; pointer-events:none; background-image:radial-gradient(var(--cream) .7px,transparent .8px); background-size:5px 5px; }
+      nav, main, footer { position:relative; z-index:1; }
+      nav { display:flex; justify-content:space-between; gap:1rem; align-items:center; text-transform:uppercase; letter-spacing:.08em; font-size:.77rem; }
+      .brand { font-family:Oswald,sans-serif; font-size:1.2rem; line-height:.9; letter-spacing:.02em; }
+      .tag { color:var(--yellow); }
+      main { width:min(100%,1000px); margin:auto 0; padding:5rem 0 3rem; }
+      h1 { font-family:Oswald,Impact,sans-serif; text-transform:uppercase; font-size:clamp(4rem,14vw,10.5rem); line-height:.8; margin:0; letter-spacing:-.045em; font-weight:700; }
+      h1 span { display:block; color:var(--red); }
+      .lede { max-width:35rem; font-size:clamp(1rem,2vw,1.25rem); line-height:1.6; margin:2.5rem 0; }
+      .actions { display:flex; flex-wrap:wrap; gap:.85rem; }
+      a.button { display:inline-flex; align-items:center; min-height:3.3rem; padding:.75rem 1.1rem; text-decoration:none; color:var(--ink); background:var(--yellow); font-weight:500; text-transform:uppercase; letter-spacing:.04em; font-size:.84rem; transition:transform .15s ease, background .15s ease; }
+      a.button:hover, a.button:focus { transform:translate(-3px,-3px); background:#ffd664; outline:2px solid var(--cream); }
+      a.button.secondary { color:var(--cream); background:transparent; border:1px solid var(--cream); }
+      footer { display:flex; align-items:end; justify-content:space-between; gap:1rem; font-size:.72rem; letter-spacing:.04em; text-transform:uppercase; color:#bcb6aa; }
+      .reel { color:var(--red); font-size:1.5rem; letter-spacing:-.25em; }
+      @media (max-width:520px) { .hero { min-height:100svh; } nav .tag { display:none; } main { padding:4rem 0 2.5rem; } footer { align-items:start; flex-direction:column; } }
+    </style>
+  </head>
+  <body>
     <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">A new independent publication</p>
-        <h1>Houston makes movies.<br><em>We tell the story.</em></h1>
-        <p class="dek">Films do not appear by magic. They are built by crews, shaped by neighborhoods, and carried by a city that rarely gets the credit. Third Coast Cinema goes inside the work.</p>
-        <a class="read-link" href="#manifesto">Read our opening statement <span>→</span></a>
-      </div>
-      <div class="hero-art" role="img" aria-label="Abstract cinematic frame inspired by Houston at night">
-        <div class="sun"></div><div class="horizon"></div><span>29.7604° N<br>95.3698° W</span>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Editorial focus">
-      <span>ON SET</span><i>◆</i><span>BEHIND THE CREDITS</span><i>◆</i><span>HOUSTON, IN FRAME</span><i>◆</i><span>THE PEOPLE WHO MAKE THE PICTURE</span>
-    </section>
-
-    <section class="store" id="store">
-      <div class="store-header">
-        <div class="store-meta">
-          <p class="label">Third Coast Cinema Gift Shop</p>
-          <span class="store-browse-link coming-soon-link">Catalog coming soon</span>
+      <nav><div class="brand">Third Coast<br />Cinema</div><div class="tag">Film lives here</div></nav>
+      <main>
+        <h1>Movies need<br /><span>Believers.</span></h1>
+        <p class="lede">Third Coast Cinema is where stories get their elbows dirty. Watch this space for films, people, and things worth arguing about after the credits roll.</p>
+        <div class="actions">
+          <a class="button" href="https://third-coast-cinema.printify.me/">Shop the collection</a>
+          <a class="button secondary" href="mailto:hello@thirdcoastcinema.com">Get in touch</a>
         </div>
-        <div class="store-title">
-          <h2>Wear the<br><em>declaration.</em></h2>
-          <p>For the people who know the third coast is not a location. It is a point of view.</p>
-        </div>
-      </div>
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1za-mpWgwZfzAcaHfPlL0JMUOP_-EMKSm&sz=w800" alt="Clapperboard Tee" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Apparel · TCC-001</p>
-            <h3>Clapperboard Tee</h3>
-            <p>Heavyweight black unisex tee. Cream clapperboard and Lone Star mark.</p>
-            <div class="product-footer">
-              <span class="price">$28</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1t4lLRucmnsW3wJNO5vnKxx2Yya0PfrGn&sz=w800" alt="Reel Star Hoodie" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Apparel · TCC-002</p>
-            <h3>Reel Star Hoodie</h3>
-            <p>Black unisex pullover. Film-reel Lone Star chest graphic.</p>
-            <div class="product-footer">
-              <span class="price">$52</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1OREOTsCNpOpLnD0nnBOBu6i10l4o7q-O&sz=w800" alt="Late Show Poster" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Print · TCC-006</p>
-            <h3>Late Show Poster</h3>
-            <p>18×24 art-deco cinema marquee. Ready to frame.</p>
-            <div class="product-footer">
-              <span class="price">$32</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1uH0plgSkwQ5h_4_3otiqAkyYPd-yGW72&sz=w800" alt="Matinee Menace Tote" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Accessories · TCC-005</p>
-            <h3>Matinee Menace Tote</h3>
-            <p>Natural canvas. Drive-in cinema graphic. Carries everything.</p>
-            <div class="product-footer">
-              <span class="price">$24</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1ar8dvuCzq0J1QnexIwzKaAJiiZcJkNZu&sz=w800" alt="Roll Credits, Y'all Mug" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Accessories · TCC-003</p>
-            <h3>Roll Credits, Y'all Mug</h3>
-            <p>White 11 oz ceramic. Texas film-strip artwork.</p>
-            <div class="product-footer">
-              <span class="price">$18</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=13qHflHYEudEYUbr1RQvDRWEYhDj0V5qn&sz=w800" alt="Third Coast Cap" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Apparel · TCC-004</p>
-            <h3>Third Coast Cap</h3>
-            <p>Washed-black unstructured cap. Cream embroidery. Red star.</p>
-            <div class="product-footer">
-              <span class="price">$30</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1A-jhUPT3yDvDQKWhIBw0eNt3pqtQHF-F&sz=w800" alt="Keep the Projector Rolling Sweatshirt" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Apparel · TCC-008</p>
-            <h3>Keep the Projector Rolling</h3>
-            <p>Black crewneck sweatshirt. Film-strip rallying cry.</p>
-            <div class="product-footer">
-              <span class="price">$46</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-swatch">
-            <img src="https://drive.google.com/thumbnail?id=1x3loM3R8tHtQePcmWUUUW46rta6sZlSZ&sz=w800" alt="Third Coast Sticker Sheet" loading="lazy">
-          </div>
-          <div class="product-info">
-            <p class="product-sku">Accessories · TCC-009</p>
-            <h3>Third Coast Sticker Sheet</h3>
-            <p>Six die-cut cinema stickers. Black, cream, and rust-red.</p>
-            <div class="product-footer">
-              <span class="price">$12</span>
-              <a href="#store" class="coming-soon-link" aria-disabled="true">Coming soon</a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="store-cta">
-        <span class="store-open-btn store-coming-soon">Full catalog coming soon →</span>
-      </div>
+      </main>
+      <footer><span>© 2026 Third Coast Cinema</span><span class="reel">●●●●●</span></footer>
     </section>
-
-    <section class="latest" id="latest">
-      <header class="latest-head">
-        <div><p class="label">Now on the Third Coast</p><h2>Stories from a film city<br>in motion.</h2></div>
-        <p class="latest-intro">A working front page for the stories we are following now: productions, policy, people, and the stubborn case for making movies in Houston.</p>
-      </header>
-      <div class="feature-grid">
-        <article class="feature feature-crew">
-          <div class="feature-art crew-photo" role="img" aria-label="Camera and sound crew working on the Houston production Inertia"><span>BEHIND THE CREDITS</span><small>Photo: Stryde Studios / <em>Inertia</em></small></div>
-          <div class="feature-copy"><p class="story-meta">In Production <span>01</span></p><h3>The people who make the picture</h3><p>On the set of <em>Inertia</em>, the frame belongs to the camera operator, boom team, performers, grips, and every pair of hands just outside it. This is the Houston film story we want to tell.</p><a href="https://www.strydestudios.com/inertia/making-of" target="_blank" rel="noreferrer">See the making-of archive <span>↗</span></a></div>
-        </article>
-        <article class="feature feature-plan">
-          <div class="feature-art festival-panel-photo" role="img" aria-label="Michael Robinson speaking on a Houston Cinema Arts Festival panel"><span>THE BIG PICTURE</span><small>Photo: Israel Angel / Rice University</small></div>
-          <div class="feature-copy"><p class="story-meta">The Case for Houston <span>02</span></p><h3>Houston has a five-year plan for film. Now comes the hard part.</h3><p>The city wants more productions, stronger training, and a working soundstage by 2030. The ambition is real. So is the distance between a plan and an industry.</p><a href="https://www.axios.com/local/houston/2026/10/08/houston-film-industry-five-year-plan-movies-tv" target="_blank" rel="noreferrer">Read the source report <span>↗</span></a></div>
-        </article>
-      </div>
-      <div class="story-grid">
-        <article class="story-tile rust-tile"><div class="tile-photo midnight-photo" role="img" aria-label="Actor seated at a table in a production still from the Houston film Midnight High"></div><p class="photo-credit">Photo: Erika Ubias / <em>Midnight High</em></p><p class="story-meta">Houston Made <span>03</span></p><h3><em>Midnight High</em>, under the lights</h3><p>A Houston production with a full press archive gives us a better starting point than hype: the work, the faces, and the image-makers who shaped it.</p><a href="https://www.midnighthtx.com/media" target="_blank" rel="noreferrer">Visit the press room ↗</a></article>
-        <article class="story-tile paper-tile"><div class="tile-photo programmer-photo" role="img" aria-label="Houston Cinema Arts Festival lead programmer Michael Robinson"></div><p class="photo-credit">Photo: Tasha Gorel / Rice University</p><p class="story-meta">Profile <span>04</span></p><h3>The programmer watching 500 films</h3><p>Michael Robinson came up through a Rice projection booth. Now he is shaping the Houston Cinema Arts Festival's curatorial voice.</p><a href="https://news.rice.edu/news/2026/rice-alum-brings-houston-cinema-arts-festival-back-campus-its-lead-programmer" target="_blank" rel="noreferrer">Read the Rice profile ↗</a></article>
-        <article class="story-tile blue-tile"><div class="tile-photo inertia-photo" role="img" aria-label="Camera and sound team filming a performer on the set of Inertia"></div><p class="photo-credit">Photo: Stryde Studios / <em>Inertia</em></p><p class="story-meta">Craft <span>05</span></p><h3>What the finished frame leaves out</h3><p>A working set is choreography: lens, light, sound, performance, and a dozen quiet corrections. We want to name the people making those corrections.</p><a href="https://www.strydestudios.com/inertia/making-of" target="_blank" rel="noreferrer">Go behind the scenes ↗</a></article>
-        <article class="story-tile acid-tile" id="finding-jazz"><div class="tile-photo city-photo" role="img" aria-label="Houston skyline at blue hour"></div><p class="story-meta">Production Notebook <span>06</span></p><h3>A Houston feature, one hard choice at a time</h3><p>Occasional field notes from <em>Finding Jazz</em>, centered on the craftspeople, locations, and practical decisions behind an independent production.</p><a href="#dispatch">Notebook coming soon →</a></article>
-      </div>
-      <p class="source-note">Preview edition: images are shown with source and photographer credits for editorial review. Publication permissions will be confirmed before public launch. Third Coast Cinema originals are marked as forthcoming.</p>
-    </section>
-
-    <section class="lead-story" id="manifesto">
-      <div class="story-number">001</div>
-      <div class="story-copy">
-        <p class="label">Opening Statement</p>
-        <h2>Third Coast Cinema Is Launching.<br>Here's Why Houston Needs It.</h2>
-        <p>Houston has the films, the crews, and the stories. It is time the city had a film press that treats them like an industry.</p>
-        <a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Continue reading →</a>
-      </div>
-      <aside class="pullquote">"The story does not begin at the premiere. It begins when someone calls action."</aside>
-    </section>
-
-    <section class="desk" id="production">
-      <header><p class="label">The Editorial Desk</p><h2>Three ways into the picture.</h2></header>
-      <div class="cards">
-        <article class="card rust"><span>01</span><p class="label">In Production</p><h3>Where the work is happening now.</h3><p>Shoot coverage, set visits, production diaries, and dispatches from the people making films across the Gulf Coast.</p><a href="#latest">Read the desk →</a></article>
-        <article class="card cream" id="profiles"><span>02</span><p class="label">Profiles</p><h3>The names behind the names.</h3><p>Directors, grips, critics, editors, actors, and craftspeople in conversations that go deeper than the press kit.</p><a href="#latest">Meet the people →</a></article>
-        <article class="card blue" id="houston"><span>03</span><p class="label">The Case for Houston</p><h3>A film city hiding in plain sight.</h3><p>Essays and arguments about what Houston has, what it needs, and why the industry should pay attention.</p><a href="#latest">Make the case →</a></article>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <p class="vertical">ABOUT TCC</p>
-      <div><p class="label">No red carpet required</p><h2>Film journalism<br>from the inside.</h2></div>
-      <div class="about-copy"><p>Third Coast Cinema covers the productions, crews, and people the rest of the press ignores. Based in Houston, it is built for readers who care how the picture gets made—and who makes it possible.</p><p>Independent. Curious. Close to the work.</p></div>
-    </section>
-
-    <section class="dispatch" id="dispatch">
-      <p class="label">The Third Coast Dispatch</p>
-      <h2>Get the next story<br>before the credits roll.</h2>
-      <form><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="you@email.com"><button type="submit">Join the list →</button></form>
-      <small>Occasional emails. No junk. Unsubscribe anytime.</small>
-    </section>
-  </main>
-
-  <footer><a class="wordmark" href="#top"><span>THIRD COAST</span><strong>CINEMA</strong></a><p>Houston film journalism from the inside.</p><p>© 2026 Third Coast Cinema</p></footer>
-  <script src="script.js"></script>
-</body>
+  </body>
 </html>
