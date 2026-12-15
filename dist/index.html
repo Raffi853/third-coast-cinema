@@ -51,6 +51,7 @@
     .masthead { border-bottom: 1px solid var(--line); background: var(--wine-dark); }
     .masthead-inner { max-width: 1200px; margin: auto; padding: 10px 32px; display: flex; justify-content: space-between; align-items: center; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-muted); }
     .masthead-title { color: var(--gold); font-weight: 700; }
+    @media (max-width: 600px) { .masthead-inner span:last-child { display: none; } }
 
     /* ── SECTION LABEL ── */
     .section-label { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 700; padding-bottom: 14px; border-bottom: 2px solid var(--gold); display: inline-block; margin-bottom: 40px; }
@@ -231,7 +232,7 @@
     <div class="story-grid">
 
       <article class="story-card">
-        <div class="story-card-img-ph"><span>Photo coming</span></div>
+        <img class="story-card-img" src="images/houston-blue-hour.png" alt="Houston at blue hour" loading="lazy">
         <p class="story-kicker">Craft</p>
         <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">The Practical Guide to Shooting Documentary in Texas Heat</a></h3>
         <p class="story-excerpt">Gear prep, location strategy, and crew welfare when the temperature climbs past 100° — lessons from productions across the Gulf Coast.</p>
@@ -305,10 +306,13 @@
     <div class="video-grid">
 
       <div class="video-lead">
-        <div class="video-embed"><span>Video coming soon</span></div>
+        <div class="video-embed" style="flex-direction:column;gap:12px;">
+          <span style="font-size:28px;opacity:.4;">▶</span>
+          <span>First video dropping soon</span>
+        </div>
         <h3>Breaking Down the BTS: How Houston's Indie Crews Work</h3>
         <p>A close look at the production culture of Gulf Coast independent film — the people, the gear, and the decisions that make a Texas indie different.</p>
-        <a class="hero-read" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer" style="color:var(--wine);border-color:var(--wine);">Watch on our channel →</a>
+        <a class="hero-read" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer" style="color:var(--wine);border-color:var(--wine);">Follow us for updates →</a>
       </div>
 
       <div class="video-list">
@@ -411,7 +415,7 @@
         <li><a href="#features">Features &amp; News</a></li>
         <li><a href="#spotlights">Filmmaker Spotlights</a></li>
         <li><a href="#video">Video &amp; Craft</a></li>
-        <li><a href="#shop">Gift Shop</a></li>
+        <li><a href="#shop">Shop</a></li>
       </ul>
     </div>
     <div class="footer-col">
