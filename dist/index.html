@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Third Coast Cinema — Houston's film publication. Filmmaker spotlights, industry news, craft deep-dives, and the independent film community of the Gulf Coast.">
-  <title>Third Coast Cinema</title>
+  <meta name="description" content="Third Coast Cinema — the South makes movies. We cover them. Filmmaker spotlights, industry news, and craft deep-dives from the Gulf Coast.">
+  <title>Third Coast Cinema — Houston's Film Publication</title>
   <style>
     :root {
       --wine: #3d0c0c;
@@ -46,6 +46,11 @@
     .hero-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
     .hero-img-placeholder { width: 100%; aspect-ratio: 4/3; background: linear-gradient(135deg, var(--wine-mid), var(--wine-dark)); display: flex; align-items: center; justify-content: center; }
     .hero-img-placeholder span { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; color: var(--gold-dim); }
+
+    /* ── MASTHEAD STRIP ── */
+    .masthead { border-bottom: 1px solid var(--line); background: var(--wine-dark); }
+    .masthead-inner { max-width: 1200px; margin: auto; padding: 10px 32px; display: flex; justify-content: space-between; align-items: center; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-muted); }
+    .masthead-title { color: var(--gold); font-weight: 700; }
 
     /* ── SECTION LABEL ── */
     .section-label { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 700; padding-bottom: 14px; border-bottom: 2px solid var(--gold); display: inline-block; margin-bottom: 40px; }
@@ -121,6 +126,16 @@
     .product-link { display: inline-block; margin-top: auto; padding: 12px 20px; background: var(--wine); color: var(--cream); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; text-align: center; }
     .product-link:hover { background: var(--wine-mid); }
 
+    /* ── MOBILE NAV TOGGLE ── */
+    .nav-toggle { display: none; background: none; border: none; color: var(--cream); cursor: pointer; padding: 8px; }
+    .nav-toggle span { display: block; width: 22px; height: 2px; background: currentColor; margin: 4px 0; transition: .2s; }
+    @media (max-width: 600px) {
+      .nav-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--wine-dark); flex-direction: column; padding: 20px 32px; gap: 18px; border-bottom: 1px solid var(--line); }
+      .nav-links.open { display: flex; }
+      .nav-links a { font-size: 13px; }
+    }
+
     /* ── SUBSCRIBE BAND ── */
     .subscribe-band { background: var(--gold); color: var(--wine); }
     .subscribe-band-inner { max-width: 900px; margin: auto; padding: clamp(48px,6vw,80px) 32px; text-align: center; display: flex; flex-direction: column; gap: 20px; align-items: center; }
@@ -165,16 +180,28 @@
 </head>
 <body>
 
+<!-- MASTHEAD STRIP -->
+<div class="masthead">
+  <div class="masthead-inner">
+    <span class="masthead-title">Third Coast Cinema</span>
+    <span>Houston's Film Publication &nbsp;·&nbsp; December 2026</span>
+    <span>Independent film from the Gulf Coast</span>
+  </div>
+</div>
+
 <!-- NAV -->
 <div class="nav-wrap">
   <nav class="nav">
     <a class="brand" href="#top">Third Coast<br>Cinema</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#features">Features</a></li>
       <li><a href="#spotlights">Spotlights</a></li>
       <li><a href="#video">Video &amp; Craft</a></li>
       <li><a href="#shop">Shop</a></li>
     </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
     <a class="nav-subscribe" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Subscribe</a>
   </nav>
 </div>
@@ -184,9 +211,9 @@
   <div class="hero">
     <div class="hero-inner">
       <div>
-        <p class="hero-eyebrow">Featured — Filmmaker Spotlight</p>
+        <p class="hero-eyebrow">Cover Story — Filmmaker Spotlight</p>
         <h1>Before the Camera Rolls: Magic Hoskins on Building the Image Together</h1>
-        <p class="hero-deck">The image comes together before the first take — in the scout, the conversation, the plan, and the people who make a frame mean something. Houston cinematographer Magic Hoskins on the collaborative discipline behind documentary, features, and commercial work across the Gulf Coast.</p>
+        <p class="hero-deck">Great cinematography starts before anyone says action. Houston DP Magic Hoskins on the conversations, scouts, and decisions that make a frame mean something — and why collaboration is the craft.</p>
         <p class="hero-byline">By Third Coast Cinema &nbsp;·&nbsp; Houston, TX</p>
         <a class="hero-read" href="https://www.magichoskinsdp.com/credits2" target="_blank" rel="noreferrer">Explore Magic's work →</a>
       </div>
@@ -316,7 +343,7 @@
   <div class="ad-slot-inner">
     <div>
       <p class="ad-slot-label">Sponsor</p>
-      <p style="font-size:16px; line-height:1.4;">Reach Houston's independent film community. <strong style="color:var(--gold);">Third Coast Cinema</strong> editorial sponsorships now open.</p>
+      <p style="font-size:16px; line-height:1.4;">Your brand, in front of Houston's film community. <strong style="color:var(--gold);">Third Coast Cinema</strong> editorial sponsorships — now accepting applications.</p>
     </div>
     <a class="ad-slot-cta" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Learn more →</a>
   </div>
@@ -326,7 +353,7 @@
 <section class="shop" id="shop">
   <div class="shop-inner">
     <div class="shop-header">
-      <span class="section-label">Gift Shop</span>
+      <span class="section-label">Wear It.</span>
       <a class="shop-see-all" href="https://third-coast-cinema.printify.me/" target="_blank" rel="noreferrer">See full collection →</a>
     </div>
     <div class="product-grid">
@@ -365,8 +392,8 @@
 <!-- SUBSCRIBE BAND -->
 <section class="subscribe-band">
   <div class="subscribe-band-inner">
-    <h2>Houston film, in your inbox.</h2>
-    <p>Filmmaker spotlights, industry news, craft deep-dives, and what's happening on the Gulf Coast — delivered free to subscribers.</p>
+    <h2>The South makes movies.<br>We cover them.</h2>
+    <p>Filmmaker spotlights, craft deep-dives, and the independent film stories that don't make the trades — free, in your inbox.</p>
     <a class="subscribe-btn" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Subscribe free →</a>
   </div>
 </section>
@@ -376,7 +403,7 @@
   <div class="footer">
     <div class="footer-brand">
       <a class="brand" href="#top">Third Coast Cinema</a>
-      <p class="footer-mission">Houston's film publication — spotlighting the independent filmmakers, storytellers, and crews building something real on the Gulf Coast.</p>
+      <p class="footer-mission">Houston makes films the industry hasn't discovered yet. We've been here the whole time.</p>
     </div>
     <div class="footer-col">
       <h4>Sections</h4>
