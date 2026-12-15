@@ -1,0 +1,40 @@
+/* ─── Gift Shop ─────────────────────────────────────────────── */
+.store{background:#171713;color:#eee9dd;border-bottom:1px solid rgba(238,233,221,.15)}
+
+.store-header{display:grid;grid-template-columns:28% 72%;gap:4vw;padding:5vw 4vw 4vw;border-bottom:1px solid rgba(238,233,221,.1);align-items:end}
+.store-meta{display:flex;flex-direction:column;gap:28px}
+.store-browse-link{color:#d6e569;text-decoration:none;font:600 11px "DM Sans";text-transform:uppercase;letter-spacing:.15em;border-bottom:1px solid #d6e569;padding-bottom:4px;align-self:start}
+.store-title h2{font:400 clamp(52px,6.5vw,100px)/1 "Libre Caslon Display",serif;color:#d6e569;margin:.3em 0 .6em}
+.store-title h2 em{color:#c94c2b;font-style:normal}
+.store-title>p{font:20px/1.45 "Libre Caslon Display",serif;color:rgba(238,233,221,.6);max-width:380px;margin:0}
+
+/* Product grid */
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(238,233,221,.08)}
+
+.product-card{background:#171713;display:flex;flex-direction:column;min-height:360px}
+
+.product-swatch{position:relative;aspect-ratio:1;overflow:hidden;background:#0e0e0b}
+.product-swatch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .4s ease}
+.product-card:hover .product-swatch img{transform:scale(1.04)}
+
+.product-info{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1}
+.product-sku{font:600 10px "DM Sans";text-transform:uppercase;letter-spacing:.18em;color:rgba(238,233,221,.35);margin:0 0 8px}
+.product-card h3{font:400 22px/1.05 "Libre Caslon Display",serif;margin:0 0 8px;color:#eee9dd}
+.product-card>div>p:not(.product-sku){font:13px/1.55 "DM Sans";color:rgba(238,233,221,.55);flex:1;margin:0}
+
+.product-footer{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid rgba(238,233,221,.08)}
+.price{font:600 18px "DM Sans";color:#d6e569}
+.product-footer a{color:#eee9dd;text-decoration:none;font:600 10px "DM Sans";text-transform:uppercase;letter-spacing:.14em;border-bottom:1px solid rgba(238,233,221,.25);padding-bottom:3px;transition:color .15s,border-color .15s}
+.product-footer a:hover{color:#d6e569;border-color:#d6e569}
+
+/* CTA row */
+.store-cta{padding:28px 4vw;text-align:center;border-top:1px solid rgba(238,233,221,.08)}
+.store-open-btn{display:inline-block;background:#d6e569;color:#171713;text-decoration:none;font:600 12px "DM Sans";text-transform:uppercase;letter-spacing:.14em;padding:14px 28px 11px;border:0}
+.store-open-btn:hover{background:#c8d952}
+
+/* Coming-soon states — remove once Printify catalog is live */
+.coming-soon-link{color:rgba(238,233,221,.3)!important;border-color:rgba(238,233,221,.15)!important;cursor:default;pointer-events:none}
+.store-coming-soon{background:rgba(238,233,221,.12)!important;color:rgba(238,233,221,.35)!important;cursor:default;pointer-events:none}
+
+@media(max-width:1100px){.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.store-header{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}}

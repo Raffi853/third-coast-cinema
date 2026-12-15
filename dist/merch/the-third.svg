@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">The Third</title><desc id="desc">A distressed number three above the words Third Coast Cinema.</desc>
+  <rect width="1200" height="1200" fill="#171713"/><g fill="none" stroke="#b59a63" stroke-width="18" opacity=".9"><path d="M270 270h660M270 930h660"/><path d="M300 250v42M360 250v42M420 250v42M780 250v42M840 250v42M900 250v42" stroke-width="8"/></g>
+  <text x="600" y="650" text-anchor="middle" fill="#b59a63" font-family="Georgia,serif" font-size="570" font-weight="700">3</text><text x="600" y="790" text-anchor="middle" fill="#eee9dd" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="16">THIRD COAST</text><text x="600" y="850" text-anchor="middle" fill="#eee9dd" font-family="Georgia,serif" font-size="72" letter-spacing="8">CINEMA</text><text x="600" y="1010" text-anchor="middle" fill="#b59a63" font-family="Arial,sans-serif" font-size="22" letter-spacing="8">THE PEOPLE WHO GET IT</text>
+</svg>
