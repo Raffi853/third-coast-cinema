@@ -229,7 +229,14 @@
       .masthead-inner { padding: 8px 20px; }
     }
   </style>
-</head>
+<link rel="canonical" href="https://thethirdcoastcinema.com/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Third Coast Cinema — Houston's Film Publication">
+<meta property="og:description" content="The crews. The productions. The people building a film city.">
+<meta property="og:url" content="https://thethirdcoastcinema.com/">
+<meta property="og:image" content="https://thethirdcoastcinema.com/images/houston-film-crew.png">
+<style>.product-image{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-status{max-width:740px;line-height:1.6;margin-bottom:24px;color:var(--cream-dim)}.image-note{font-size:10px;opacity:.65;margin-top:14px}.rss-grid{margin-top:24px}.story-excerpt{margin:12px 0}.cat-pill:first-child{padding-left:18px}section{scroll-margin-top:80px}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:5px}@media(max-width:600px){.product-grid{grid-template-columns:1fr}}</style>
+<style>@media(max-width:600px){.sidebar{display:flex}.shop-header{align-items:flex-start;flex-direction:column;gap:8px}.shop-header .section-label{margin-bottom:0}}</style></head>
 <body>
 
 <!-- MASTHEAD STRIP -->
@@ -247,321 +254,71 @@
     <a class="brand" href="#top">Third Coast<br>Cinema</a>
     <ul class="nav-links" id="nav-links">
       <li><a href="#features">News</a></li>
-      <li><a href="#spotlights">Spotlights</a></li>
+      
       <li><a href="#video">Craft</a></li>
       <li><a href="#web">Around the Web</a></li>
       <li><a href="#shop">Shop</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav-links').classList.toggle('open')">
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <span></span><span></span><span></span>
     </button>
-    <a class="nav-subscribe" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Subscribe</a>
+    <a class="nav-subscribe" href="https://thirdcoastcinema.substack.com/subscribe" target="_blank" rel="noreferrer">Subscribe</a>
   </nav>
 </div>
 
-<!-- CATEGORY PILL STRIP -->
-<div class="cat-strip">
-  <div class="cat-strip-inner">
-    <span class="cat-pill active">All</span>
-    <span class="cat-pill">Directing</span>
-    <span class="cat-pill">Cinematography</span>
-    <span class="cat-pill">Screenwriting</span>
-    <span class="cat-pill">Documentary</span>
-    <span class="cat-pill">Post-Production</span>
-    <span class="cat-pill">Festivals</span>
-    <span class="cat-pill">Industry</span>
-    <span class="cat-pill">Houston Scene</span>
-    <span class="cat-pill">Spotlights</span>
-  </div>
-</div>
+<!-- CATEGORY NAVIGATION -->
+<div class="cat-strip"><nav class="cat-strip-inner" aria-label="Explore sections"><a class="cat-pill" href="#features">Read &amp; Explore</a><a class="cat-pill" href="#video">Craft</a><a class="cat-pill" href="#web">Around the Web</a><a class="cat-pill" href="#shop">Collection</a></nav></div>
 
-<!-- HERO — FULL BLEED -->
-<section id="top">
-  <div class="hero">
-    <div class="hero-bg">
-      <img src="images/houston-film-crew.png" alt="Houston film crew on set">
-    </div>
-    <div class="hero-content">
-      <div class="hero-lead">
-        <p class="hero-eyebrow">Cover Story — Filmmaker Spotlight</p>
-        <h1>Before the Camera Rolls: Magic Hoskins on Building the Image Together</h1>
-        <p class="hero-deck">Great cinematography starts before anyone says action. Houston DP Magic Hoskins on the conversations, scouts, and decisions that make a frame mean something.</p>
-        <p class="hero-byline">By Third Coast Cinema &nbsp;·&nbsp; Houston, TX</p>
-        <a class="hero-read" href="https://www.magichoskinsdp.com/credits2" target="_blank" rel="noreferrer">Read the story →</a>
-      </div>
-      <div class="hero-side">
-        <div class="hero-side-card">
-          <p class="hero-side-kicker">Industry</p>
-          <p class="hero-side-title">Houston Independent Film Scene: What's Happening in 2027</p>
-        </div>
-        <div class="hero-side-card">
-          <p class="hero-side-kicker">Community</p>
-          <p class="hero-side-title">HCAF 2026: What We Learned from This Year's Panels</p>
-        </div>
-        <div class="hero-side-card">
-          <p class="hero-side-kicker">Craft</p>
-          <p class="hero-side-title">Lighting for Heat: Exterior Techniques from Gulf Coast DPs</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- HERO -->
+<section class="hero" id="top">
+ <div class="hero-bg"><img src="images/houston-film-crew.png" alt="Illustration of a film crew against the Houston skyline"></div>
+ <div class="hero-content"><div class="hero-lead">
+ <p class="hero-eyebrow">The case for Houston</p>
+ <h1>Houston makes the films.<br>Let's tell the stories.</h1>
+ <p class="hero-deck">The crews. The productions. The people building a film city. Third Coast Cinema puts their work in the frame.</p>
+ <p class="hero-byline">Independent film from the Gulf Coast</p>
+ <a class="hero-read" href="https://thirdcoastcinema.substack.com/p/third-coast-cinema-is-launching-heres">Read why we're here &rarr;</a>
+ <p class="image-note">Editorial illustration</p></div>
+ <div class="hero-side">
+ <a class="hero-side-card" href="#features"><span class="hero-side-kicker">Start here</span><span class="hero-side-title">Our publication &amp; the Texas film community</span></a>
+ <a class="hero-side-card" href="#video"><span class="hero-side-kicker">Keep making</span><span class="hero-side-title">Craft resources for your next production</span></a>
+ <a class="hero-side-card" href="#shop"><span class="hero-side-kicker">The collection</span><span class="hero-side-title">Cinema belongs offscreen, too.</span></a></div></div></section>
 
-<!-- AD SLOT 1 — SPONSOR BANNER -->
-<div class="ad-slot ad-slot--wide">
-  <div class="ad-slot-inner">
-    <div>
-      <p class="ad-slot-label">Advertisement</p>
-      <p class="ad-slot-copy">Your brand, in front of Houston's film community. <strong style="color:var(--gold)">Third Coast Cinema</strong> editorial sponsorships — now accepting applications.</p>
-    </div>
-    <a class="ad-slot-cta" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Learn more →</a>
-  </div>
-</div>
-
-<!-- FEATURES & NEWS + SIDEBAR -->
-<section class="features-wrap" id="features">
-  <div class="features-inner">
-    <div>
-      <span class="section-label">Features &amp; News</span>
-      <div class="story-grid">
-
-        <article class="story-card">
-          <img class="story-card-img" src="images/houston-blue-hour.png" alt="Houston at blue hour" loading="lazy">
-          <p class="story-kicker">Craft</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">The Practical Guide to Shooting Documentary in Texas Heat</a></h3>
-          <p class="story-excerpt">Gear prep, location strategy, and crew welfare when the temperature climbs past 100° — lessons from productions across the Gulf Coast.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-        <article class="story-card">
-          <img class="story-card-img" src="images/festival-night.png" alt="Film festival night" loading="lazy">
-          <p class="story-kicker">Industry</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Houston Independent Film Scene: What's Happening in 2027</a></h3>
-          <p class="story-excerpt">New production companies, festival submissions, and the filmmakers quietly building something real in Texas.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-        <article class="story-card">
-          <img class="story-card-img" src="images/hcaf-panel-israel-angel.jpg" alt="HCAF panel" loading="lazy">
-          <p class="story-kicker">Community</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">HCAF 2026: What We Learned from This Year's Panels</a></h3>
-          <p class="story-excerpt">Distribution, self-financing, and the question every indie filmmaker is asking — with no clean answers yet.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-        <article class="story-card">
-          <img class="story-card-img" src="images/edit-suite.png" alt="Edit suite" loading="lazy">
-          <p class="story-kicker">Post-Production</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Color Grading the Gulf: How to Find Your Film's Look</a></h3>
-          <p class="story-excerpt">From golden-hour warmth to deep-South humidity haze — grading styles from indie colorists in the region.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-        <article class="story-card">
-          <div class="story-card-img-ph"><span>Photo coming</span></div>
-          <p class="story-kicker">Festivals</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Festival Circuit 2027: Where Texas Films Are Getting In</a></h3>
-          <p class="story-excerpt">A tracker of Houston-area submissions, acceptances, and wins on the independent festival circuit this year.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-        <article class="story-card">
-          <div class="story-card-img-ph"><span>Photo coming</span></div>
-          <p class="story-kicker">Business</p>
-          <h3><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Budgeting Your First Feature in Texas: A Real Number Breakdown</a></h3>
-          <p class="story-excerpt">No fantasy budgets. What it actually costs to make a low-budget feature in Houston today.</p>
-          <p class="story-byline">Third Coast Cinema</p>
-        </article>
-
-      </div>
-    </div>
-
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      <div class="sidebar-section">
-        <div class="sidebar-label">Trending</div>
-        <div class="sidebar-item">
-          <p class="sidebar-item-kicker">Spotlight</p>
-          <h4><a href="https://www.magichoskinsdp.com" target="_blank" rel="noreferrer">Magic Hoskins on the Houston Film Ecosystem</a></h4>
-          <p class="sidebar-item-meta">Featured &nbsp;·&nbsp; Dec 2026</p>
-        </div>
-        <div class="sidebar-item">
-          <p class="sidebar-item-kicker">Craft</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Sound in the South: Recording Clean Audio Outdoors</a></h4>
-          <p class="sidebar-item-meta">Craft &nbsp;·&nbsp; Dec 2026</p>
-        </div>
-        <div class="sidebar-item">
-          <p class="sidebar-item-kicker">Community</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">HCAF 2026 Panel Recap — What We Heard</a></h4>
-          <p class="sidebar-item-meta">Community &nbsp;·&nbsp; Nov 2026</p>
-        </div>
-        <div class="sidebar-item">
-          <p class="sidebar-item-kicker">Industry</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">The Texas Film Incentive: What It Actually Covers</a></h4>
-          <p class="sidebar-item-meta">Industry &nbsp;·&nbsp; Nov 2026</p>
-        </div>
-      </div>
-
-      <!-- SIDEBAR AD -->
-      <div class="sidebar-ad">
-        <p class="sidebar-ad-label">Sponsor</p>
-        <p class="sidebar-ad-copy">Reach Houston filmmakers, crews, and film community members every week.</p>
-        <a class="sidebar-ad-cta" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Advertise with us →</a>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- FILMMAKER SPOTLIGHTS -->
-<section class="spotlights" id="spotlights">
-  <div class="spotlights-inner">
-    <div class="spotlights-header">
-      <span class="section-label">Filmmaker Spotlights</span>
-      <a class="spotlights-see-all" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">See all →</a>
-    </div>
-    <div class="spotlight-grid">
-      <div class="spotlight-card">
-        <img class="spotlight-card-img" src="images/michael-robinson-tasha-gorel.jpg" alt="Michael Robinson and Tasha Gorel" loading="lazy">
-        <div class="spotlight-overlay">
-          <p class="spotlight-role">Director / Producer</p>
-          <p class="spotlight-name">Michael Robinson &amp; Tasha Gorel</p>
-          <p class="spotlight-loc">Houston, TX</p>
-        </div>
-      </div>
-      <div class="spotlight-card">
-        <img class="spotlight-card-img" src="images/midnight-high-erika-ubias.webp" alt="Erika Ubias" loading="lazy">
-        <div class="spotlight-overlay">
-          <p class="spotlight-role">Writer / Director</p>
-          <p class="spotlight-name">Erika Ubias</p>
-          <p class="spotlight-loc">Houston, TX</p>
-        </div>
-      </div>
-      <div class="spotlight-card">
-        <img class="spotlight-card-img" src="images/inertia-bts.jpg" alt="Behind the scenes" loading="lazy">
-        <div class="spotlight-overlay">
-          <p class="spotlight-role">Cinematographer</p>
-          <p class="spotlight-name">Magic Hoskins</p>
-          <p class="spotlight-loc">Houston, TX</p>
-        </div>
-      </div>
-      <div class="spotlight-card">
-        <div class="spotlight-card-img-ph"><span>Your story →</span></div>
-        <div class="spotlight-overlay">
-          <p class="spotlight-role">Submit Your Project</p>
-          <p class="spotlight-name">Houston Filmmaker</p>
-          <p class="spotlight-loc">Be featured on TCC</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- AD SLOT 2 — BETWEEN SPOTLIGHTS AND VIDEO -->
-<div class="ad-slot">
-  <div class="ad-slot-inner">
-    <div>
-      <p class="ad-slot-label">Advertisement</p>
-      <p class="ad-slot-copy">Film gear, production services, post facilities — connect with the Houston film industry. <strong style="color:var(--gold)">Partner with Third Coast Cinema.</strong></p>
-    </div>
-    <a class="ad-slot-cta" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Get in touch →</a>
-  </div>
-</div>
+<!-- FEATURES -->
+<section class="features-wrap" id="features"><div class="features-inner"><div><h2 class="section-label">Read &amp; Explore</h2><div class="story-grid"><article class="story-card"><img class="story-card-img" src="images/houston-blue-hour.png" alt="Editorial illustration" loading="lazy"><p class="story-kicker">From TCC</p><h3><a href="https://thirdcoastcinema.substack.com/p/third-coast-cinema-is-launching-heres">Why Houston Needs Its Own Film Press</a></h3><p class="story-excerpt">Our opening statement: the work exists. The record of that work should, too.</p><p class="story-byline">Third Coast Cinema &middot; October 24, 2026</p></article><article class="story-card"><img class="story-card-img" src="images/festival-night.png" alt="Editorial illustration" loading="lazy"><p class="story-kicker">Houston / Official resource</p><h3><a href="https://www.cinemahtx.org/">Houston Cinema Arts Society</a></h3><p class="story-excerpt">Explore screenings, programs, and the Houston Cinema Arts Festival at the source.</p><p class="story-byline">External resource &middot; Illustrated card</p></article><article class="story-card"><img class="story-card-img" src="images/houston-film-crew.png" alt="Editorial illustration" loading="lazy"><p class="story-kicker">Texas / Official resource</p><h3><a href="https://gov.texas.gov/film">Texas Film Commission</a></h3><p class="story-excerpt">Production resources, crew directories, and official program information.</p><p class="story-byline">External resource &middot; Illustrated card</p></article><article class="story-card"><img class="story-card-img" src="images/edit-suite.png" alt="Editorial illustration" loading="lazy"><p class="story-kicker">Community / Official resource</p><h3><a href="https://www.austinfilm.org/">Austin Film Society</a></h3><p class="story-excerpt">Find screenings, filmmaker programs, and resources from AFS.</p><p class="story-byline">External resource &middot; Illustrated card</p></article></div></div>
+<aside class="sidebar"><div class="sidebar-section"><h2 class="sidebar-label">The TCC beat</h2><div class="sidebar-item"><h3>In production</h3><p class="story-excerpt">The work behind the finished frame.</p></div><div class="sidebar-item"><h3>People &amp; craft</h3><p class="story-excerpt">The filmmakers and crews shaping the Gulf Coast.</p></div><div class="sidebar-item"><h3>The case for Houston</h3><p class="story-excerpt">A film city deserves a film press.</p></div></div><a class="subscribe-btn" href="https://thirdcoastcinema.substack.com/subscribe">Get the newsletter &rarr;</a></aside></div></section>
 
 <!-- VIDEO & CRAFT -->
-<section class="video-craft" id="video">
-  <div class="video-craft-inner">
-    <span class="section-label">Video &amp; Craft</span>
-    <div class="video-grid">
-      <div class="video-lead">
-        <div class="video-embed">
-          <span>▶</span>
-          <span>First video dropping soon</span>
-        </div>
-        <h3>Breaking Down the BTS: How Houston's Indie Crews Work</h3>
-        <p>A close look at the production culture of Gulf Coast independent film — the people, the gear, and the decisions that make a Texas indie different.</p>
-        <a class="video-read" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Follow us for updates →</a>
-      </div>
-      <div class="video-list">
-        <div class="video-list-item">
-          <p class="video-list-kicker">Craft</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Lighting for Heat: Exterior Techniques from Gulf Coast DPs</a></h4>
-          <p class="video-list-desc">How natural light behaves differently at 29° latitude and what to do about it.</p>
-        </div>
-        <div class="video-list-item">
-          <p class="video-list-kicker">Production</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Sound in the South: Recording Clean Audio Outdoors</a></h4>
-          <p class="video-list-desc">Wind, humidity, ambient noise — a practical guide from Texas location sound mixers.</p>
-        </div>
-        <div class="video-list-item">
-          <p class="video-list-kicker">Post</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Color Grading the Gulf: How to Find Your Film's Look</a></h4>
-          <p class="video-list-desc">From golden-hour warmth to deep-South humidity haze.</p>
-        </div>
-        <div class="video-list-item">
-          <p class="video-list-kicker">Business</p>
-          <h4><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Budgeting Your First Feature in Texas: A Real Number Breakdown</a></h4>
-          <p class="video-list-desc">No fantasy budgets. What it actually costs.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="video-craft" id="video"><div class="video-craft-inner"><h2 class="section-label">The Craft Desk</h2><div class="video-grid"><div class="video-lead"><img src="images/edit-suite.png" alt="Editorial illustration of a color grading suite" loading="lazy"><h3>Make the next frame count.</h3><p>Explore filmmaking craft and production resources from established film publications. These links take you to their own coverage.</p></div><div class="video-list"><div class="video-list-item"><p class="video-list-kicker">Filmmaking</p><h4><a href="https://nofilmschool.com/">No Film School &rarr;</a></h4><p class="video-list-desc">Explore its filmmaking coverage and tutorials.</p></div><div class="video-list-item"><p class="video-list-kicker">Independent film</p><h4><a href="https://filmmakermagazine.com/">Filmmaker Magazine &rarr;</a></h4><p class="video-list-desc">Read its interviews and independent filmmaking coverage.</p></div><div class="video-list-item"><p class="video-list-kicker">Texas resources</p><h4><a href="https://gov.texas.gov/film">Texas Film Commission &rarr;</a></h4><p class="video-list-desc">Start with official production and workforce resources.</p></div></div></div></div></section>
 
-<!-- FROM AROUND THE WEB (RSS) -->
-<section class="rss-section" id="web">
-  <div class="rss-inner">
-    <div class="rss-header">
-      <div>
-        <span class="section-label">From Around the Web</span>
-        <p class="rss-subhead">What the film world is talking about</p>
-      </div>
-    </div>
-    <div class="rss-grid" id="rss-feed">
-      <div id="rss-loading">Loading latest stories…</div>
-    </div>
-  </div>
-</section>
-
-<!-- AD SLOT 3 — BANNER ROW -->
-<div class="ad-slot ad-slot--wide">
-  <div class="ad-slot-banner">
-    <span class="ad-slot-banner-label">Advertisement</span>
-    <div class="ad-slot-banner-box">728 × 90 Leaderboard Ad · Available</div>
-  </div>
-</div>
+<!-- FROM AROUND THE WEB -->
+<section class="rss-section" id="web"><div class="rss-inner"><h2 class="section-label">Around the Web</h2><p class="rss-subhead">Film publications worth keeping close. Browse their latest coverage.</p><div class="rss-grid"><a class="rss-card" href="https://www.indiewire.com/"><h3>IndieWire &rarr;</h3><p>Film and industry coverage.</p></a><a class="rss-card" href="https://nofilmschool.com/"><h3>No Film School &rarr;</h3><p>Filmmaking craft and tools.</p></a><a class="rss-card" href="https://thefilmstage.com/"><h3>The Film Stage &rarr;</h3><p>Reviews and film coverage.</p></a><a class="rss-card" href="https://filmmakermagazine.com/"><h3>Filmmaker Magazine &rarr;</h3><p>Independent filmmaking.</p></a></div></div></section>
 
 <!-- SHOP -->
 <section class="shop" id="shop">
   <div class="shop-inner">
     <div class="shop-header">
-      <span class="section-label">Wear It.</span>
+      <h2 class="section-label">The TCC Collection</h2>
       <a class="shop-see-all" href="https://third-coast-cinema.printify.me/" target="_blank" rel="noreferrer">See full collection →</a>
     </div>
-    <div class="product-grid">
+    <p class="shop-status">Explore the designs and request an availability notification on the store. Purchasing is currently unavailable. Prices shown are the listed product prices; shipping is shown by the store when checkout is available.</p><div class="product-grid">
       <div class="product-card">
-        <div class="product-img-ph"><span>Product image</span></div>
+        <img class="product-image" src="images/reel-star-hoodie.jpg" alt="Reel Star Hoodie product mockup from the TCC store" loading="lazy">
         <div class="product-info">
           <p class="product-name">Reel Star Hoodie</p>
           <p class="product-price">$52</p>
-          <a class="product-link" href="https://third-coast-cinema.printify.me/product/34807096" target="_blank" rel="noreferrer">Shop now →</a>
+          <a class="product-link" href="https://third-coast-cinema.printify.me/product/34807096" target="_blank" rel="noreferrer">View product →</a>
         </div>
       </div>
       <div class="product-card">
-        <div class="product-img-ph"><span>Product image</span></div>
+        <img class="product-image" src="images/cinema-mug.jpg" alt="Third Coast Cinema 15oz mug product mockup from the TCC store" loading="lazy">
         <div class="product-info">
-          <p class="product-name">Texas After Dark Mug</p>
+          <p class="product-name">15oz Cinema Mug</p>
           <p class="product-price">$22</p>
-          <a class="product-link" href="https://third-coast-cinema.printify.me/product/34807084" target="_blank" rel="noreferrer">Shop now →</a>
+          <a class="product-link" href="https://third-coast-cinema.printify.me/product/34807084" target="_blank" rel="noreferrer">View product →</a>
         </div>
       </div>
-      <div class="product-card">
-        <div class="product-img-ph"><span>More coming</span></div>
-        <div class="product-info">
-          <p class="product-name">Full Collection</p>
-          <p class="product-price">Tees, hats, prints &amp; more</p>
-          <a class="product-link" href="https://third-coast-cinema.printify.me/" target="_blank" rel="noreferrer">Browse all →</a>
-        </div>
-      </div>
+
     </div>
   </div>
 </section>
@@ -571,7 +328,7 @@
   <div class="subscribe-band-inner">
     <h2>The South makes movies.<br>We cover them.</h2>
     <p>Filmmaker spotlights, craft deep-dives, and the independent film stories that don't make the trades — free, in your inbox.</p>
-    <a class="subscribe-btn" href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Subscribe free →</a>
+    <a class="subscribe-btn" href="https://thirdcoastcinema.substack.com/subscribe" target="_blank" rel="noreferrer">Subscribe free →</a>
   </div>
 </section>
 
@@ -585,9 +342,9 @@
     <div class="footer-col">
       <h4>Sections</h4>
       <ul>
-        <li><a href="#features">Features &amp; News</a></li>
-        <li><a href="#spotlights">Filmmaker Spotlights</a></li>
-        <li><a href="#video">Video &amp; Craft</a></li>
+        <li><a href="#features">Read &amp; Explore</a></li>
+        
+        <li><a href="#video">Craft Resources</a></li>
         <li><a href="#web">Around the Web</a></li>
         <li><a href="#shop">Shop</a></li>
       </ul>
@@ -596,9 +353,9 @@
       <h4>Third Coast</h4>
       <ul>
         <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Newsletter</a></li>
-        <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">About</a></li>
-        <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Advertise</a></li>
-        <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Submit a Story</a></li>
+        <li><a href="https://thirdcoastcinema.substack.com/about">About</a></li>
+
+
       </ul>
     </div>
     <div class="footer-col">
@@ -606,8 +363,8 @@
       <ul>
         <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Substack</a></li>
         <li><a href="https://third-coast-cinema.printify.me/" target="_blank" rel="noreferrer">Gift Shop</a></li>
-        <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">Instagram</a></li>
-        <li><a href="https://thirdcoastcinema.substack.com" target="_blank" rel="noreferrer">YouTube</a></li>
+
+
       </ul>
     </div>
   </div>
@@ -617,59 +374,15 @@
   </div>
 </footer>
 
+
+
 <script>
-// RSS feed loader — fetches from IndieWire and No Film School via rss2json proxy
-(function() {
-  var feeds = [
-    { url: 'https://www.indiewire.com/feed/', source: 'IndieWire' },
-    { url: 'https://nofilmschool.com/feed', source: 'No Film School' }
-  ];
-  var container = document.getElementById('rss-feed');
-  var allItems = [];
-  var loaded = 0;
-
-  feeds.forEach(function(feed) {
-    fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feed.url) + '&api_key=public&count=4')
-      .then(function(r) { return r.json(); })
-      .then(function(data) {
-        if (data.items) {
-          data.items.slice(0, 2).forEach(function(item) {
-            allItems.push({ title: item.title, link: item.link, desc: (item.description || '').replace(/<[^>]+>/g,'').slice(0, 100) + '…', source: feed.source });
-          });
-        }
-      })
-      .catch(function(){})
-      .finally(function() {
-        loaded++;
-        if (loaded === feeds.length) renderRSS();
-      });
-  });
-
-  function renderRSS() {
-    if (!allItems.length) {
-      container.innerHTML = '<div class="rss-card"><p class="rss-card-desc" style="color:var(--text-muted)">External stories will appear here once feeds are configured.</p></div>';
-      return;
-    }
-    container.innerHTML = allItems.map(function(item) {
-      return '<div class="rss-card"><p class="rss-source">' + item.source + '</p><h4><a href="' + item.link + '" target="_blank" rel="noreferrer">' + item.title + '</a></h4><p class="rss-card-desc">' + item.desc + '</p><a class="rss-card-link" href="' + item.link + '" target="_blank" rel="noreferrer">Read →</a></div>';
-    }).join('');
-  }
-
-  // Fallback: if JS fetch blocked (ChatGPT Sites CSP), show static placeholder cards
-  setTimeout(function() {
-    if (!allItems.length && loaded < feeds.length) {
-      container.innerHTML = [
-        { source: 'IndieWire', title: 'The 100 Most-Anticipated Films of 2027', link: 'https://www.indiewire.com', desc: 'The films we cannot wait to see this year.' },
-        { source: 'No Film School', title: '7 DIY Cinematography Hacks Hiding in Your House', link: 'https://nofilmschool.com', desc: 'Gear you already own. Shots you haven\'t tried.' },
-        { source: 'The Film Stage', title: 'Sundance 2027 Lineup Announced', link: 'https://thefilmstage.com', desc: 'Full lineup for the annual Park City showcase.' },
-        { source: 'Filmmaker Magazine', title: 'Self-Distribution in 2027: What\'s Actually Working', link: 'https://filmmakermagazine.com', desc: 'Practitioners share their honest numbers.' }
-      ].map(function(item) {
-        return '<div class="rss-card"><p class="rss-source">' + item.source + '</p><h4><a href="' + item.link + '" target="_blank" rel="noreferrer">' + item.title + '</a></h4><p class="rss-card-desc">' + item.desc + '</p><a class="rss-card-link" href="' + item.link + '" target="_blank" rel="noreferrer">Read →</a></div>';
-      }).join('');
-    }
-  }, 4000);
-})();
+const menu = document.querySelector('.nav-toggle');
+const links = document.getElementById('nav-links');
+function closeMenu() { links.classList.remove('open'); menu.setAttribute('aria-expanded','false'); }
+menu.addEventListener('click', () => { menu.setAttribute('aria-expanded', String(links.classList.toggle('open'))); });
+links.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
 </script>
-
 </body>
 </html>
